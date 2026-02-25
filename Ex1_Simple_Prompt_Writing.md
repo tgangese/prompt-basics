@@ -1,20 +1,23 @@
-
-# Simple Prompt Writing
-
-#   direct instruction prompt (“List three programming languages”).
-
-# Python  
-Widely used for web development, data science, automation, and AI.
-
-# Java 
-Common in enterprise applications, Android development, and large-scale systems.
-
-# C++ 
-Used in systems programming, game development, and performance-critical applications.
-
-# 2 question style prompt (“What are the benefits of Python for AI?”).
+# Exercise 1: Simple Prompt Writing
 
 
+# 1. Direct Instruction Prompt
+
+"List three programming languages."
+
+# Model output:
+
+Python
+Java
+C++
+
+# Brief analysis: 
+The output is extremely short, direct, and strictly follows the instruction — just a bullet/list without any extra explanation or context. This style is efficient for simple fact-retrieval tasks.
+
+# 2. Question Style Prompt
+"What are the benefits of Python for AI?"
+
+# Model output:
 Python offers several key advantages for Artificial Intelligence development:
 
 # Extensive AI & ML Libraries
@@ -23,19 +26,18 @@ Libraries like TensorFlow, PyTorch, scikit-learn, and Keras provide powerful too
 # Simple and Readable Syntax
 Python’s clean syntax allows developers to prototype and experiment quickly, which is critical in AI research and development.
 
-# Large Community Support
-A massive global community contributes tutorials, documentation, and open-source tools.
+# Brief analysis:
+ The response is detailed, explanatory, structured (with headings/bullets), and educational. It goes far beyond a simple list — it explains why each benefit matters and provides concrete examples.
 
-# Strong Data Handling Capabilities
-Libraries such as NumPy and pandas make it easy to manipulate and analyze large datasets.
+ # Comparing model answers .
+Direct instruction prompt ("List three programming languages"):
+Short, concise, straight to the point — just a simple list of three names with no explanation.
 
-# Cross-Platform Compatibility
-Python runs on Windows, macOS, and Linux, making deployment flexible.
+Question style prompt ("What are the benefits of Python for AI?"):
+Much more detailed — gives full explanations, examples of libraries, reasons why each benefit matters, and structured points.
 
-# Integration Capabilities
-Python integrates well with C/C++, Java, and other languages for performance optimization.
+# differences observed:
 
-# 3. Comparing model answers.
- Direct instruction prompt: The answere is Short and concise
-
-Question style prompt:Give detailed explanation
+The direct prompt gets a minimal, fact-only answer (quick and literal).
+The question prompt makes the model explain and teach, producing longer, richer, more helpful output.
+Both are very clear, but the question style feels conversational and educational while the direct style stays strictly obedient and brief.
