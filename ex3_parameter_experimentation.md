@@ -3,8 +3,6 @@
 
  # Experiment 1: Temperature (0.2 vs 0.9)
 
-# Prompt
-
 Write a short paragraph about a future city.
 
 # Temperature = 0.2
@@ -24,8 +22,6 @@ The future city shimmers beneath a lattice of solar glass, its towers wrapped in
 The low-temperature response is structured, predictable, and informational, while the high-temperature version uses vivid imagery and metaphor, showing greater creativity but slightly less restraint in tone.
 
 # Experiment 2: Top-p (0.5 vs 1.0)
-
-# Prompt
 
 Write a short paragraph about a future city.
 
